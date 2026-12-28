@@ -1,13 +1,13 @@
 # Ongdam (`@La_os48`) — Spec-First Web & Product Builder
 
-> **See a working interactive demo before you pay a dollar.**
+> **See a working interactive demo before you pay a dollar.**  
 > Landing pages, product redesigns, UI bug fixes, Python/Node automations & rapid prototypes shipped same day.
 
 🌐 **Live Portfolio:** https://saksitthongnuk456-stack.github.io/rapidbuild-24h/
 
 ---
 
-## Live Interactive Showcase (8 Working Demos)
+## Live Interactive Showcase (9 Working Demos)
 
 | Project / Concept | Category | What's Inside | Live Demo |
 | :--- | :--- | :--- | :--- |
@@ -19,6 +19,7 @@
 | **Payrail `/agents` Sandbox** | ERC-8183 Escrow UI | Unified route nav + offline 4-step USDC escrow state-machine preview | [Open Demo ↗](https://saksitthongnuk456-stack.github.io/rapidbuild-24h/redesign-payrail.html) |
 | **LaunchTime.today Redesign** | Launch Directory SaaS | Slim cookie bar, clean 7-day board, interactive upvote & pricing layout | [Open Demo ↗](https://saksitthongnuk456-stack.github.io/rapidbuild-24h/redesign-launchtime.html) |
 | **Alleyoop Waitlist Redesign** | AI Agent SaaS | Interactive task preview widget, 3-step How It Works & working FAQ | [Open Demo ↗](https://saksitthongnuk456-stack.github.io/rapidbuild-24h/redesign-alleyoop.html) |
+| **Colorado AI Advisor** | B2B AI Consulting | Missed-call revenue estimator & industry pre-filled intake | [Open Demo ↗](https://saksitthongnuk456-stack.github.io/rapidbuild-24h/redesign-coloradoai.html) |
 
 ---
 
