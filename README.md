@@ -7,7 +7,7 @@
 
 ---
 
-## Live Interactive Showcase (9 Working Demos)
+## Live Interactive Showcase (10 Working Demos)
 
 | Project / Concept | Category | What's Inside | Live Demo |
 | :--- | :--- | :--- | :--- |
@@ -20,6 +20,7 @@
 | **LaunchTime.today Redesign** | Launch Directory SaaS | Slim cookie bar, clean 7-day board, interactive upvote & pricing layout | [Open Demo ↗](https://saksitthongnuk456-stack.github.io/rapidbuild-24h/redesign-launchtime.html) |
 | **Alleyoop Waitlist Redesign** | AI Agent SaaS | Interactive task preview widget, 3-step How It Works & working FAQ | [Open Demo ↗](https://saksitthongnuk456-stack.github.io/rapidbuild-24h/redesign-alleyoop.html) |
 | **Colorado AI Advisor** | B2B AI Consulting | Missed-call revenue estimator & industry pre-filled intake | [Open Demo ↗](https://saksitthongnuk456-stack.github.io/rapidbuild-24h/redesign-coloradoai.html) |
+| **Runzivo CI & Sandboxes** | Dev Infra SaaS | Firecracker lifecycle simulator, slim cookie toast & currency tabs | [Open Demo ↗](https://saksitthongnuk456-stack.github.io/rapidbuild-24h/redesign-runzivo.html) |
 
 ---
 
