@@ -7,7 +7,7 @@
 
 ---
 
-## Live Interactive Showcase (6 Working Demos)
+## Live Interactive Showcase (7 Working Demos)
 
 | Project / Concept | Category | What's Inside | Live Demo |
 | :--- | :--- | :--- | :--- |
@@ -17,6 +17,7 @@
 | **Precision Algorithms Desk** | Quant / Analytics UI | Uncluttered laptop navbar, interactive spread slider & scannable feature grid | [Open Demo ↗](https://saksitthongnuk456-stack.github.io/rapidbuild-24h/redesign-precision.html) |
 | **QUBLOK Homepage** | Web3 / Post-Quantum | Visible desktop nav, interactive layered cube & HYBITO miner switcher | [Open Demo ↗](https://saksitthongnuk456-stack.github.io/rapidbuild-24h/redesign-qublok.html) |
 | **Payrail `/agents` Sandbox** | ERC-8183 Escrow UI | Unified route nav + offline 4-step USDC escrow state-machine preview | [Open Demo ↗](https://saksitthongnuk456-stack.github.io/rapidbuild-24h/redesign-payrail.html) |
+| **LaunchTime.today Redesign** | Launch Directory SaaS | Slim cookie bar, clean 7-day board, interactive upvote & pricing layout | [Open Demo ↗](https://saksitthongnuk456-stack.github.io/rapidbuild-24h/redesign-launchtime.html) |
 
 ---
 
